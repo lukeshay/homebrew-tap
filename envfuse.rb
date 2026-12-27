@@ -2,23 +2,23 @@
 class Envfuse < Formula
   desc "Run any command with its secrets loaded as environment variables"
   homepage "https://github.com/lukeshay/envfuse"
-  version "0.2.0"
+  version "0.3.0"
   license "Apache-2.0"
 
   on_macos do
     depends_on arch: :arm64
-    url "https://github.com/lukeshay/envfuse/releases/download/v0.2.0/envfuse-macos-arm64.tar.gz"
-    sha256 "c1d0094cceb5489108f5342a6ac396f9a481130c00661267fec8110ea6bed8ad"
+    url "https://github.com/lukeshay/envfuse/releases/download/v0.3.0/envfuse-macos-arm64.tar.gz"
+    sha256 "86429e211f420f428d92509e336f726a2a8f686d8693b8218e62fad9ca86d809"
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/lukeshay/envfuse/releases/download/v0.2.0/envfuse-linux-arm64.tar.gz"
-      sha256 "f6a0a5f28021609f8ea6549970d3fd9edebcf12c7514878135d55eaa07a421f6"
+      url "https://github.com/lukeshay/envfuse/releases/download/v0.3.0/envfuse-linux-arm64.tar.gz"
+      sha256 "7af1800dd8b3833f46ad185980c58444d0f99dd089ee55b20e1ec5212cb8ee49"
     end
     on_intel do
-      url "https://github.com/lukeshay/envfuse/releases/download/v0.2.0/envfuse-linux-x64.tar.gz"
-      sha256 "bcacdb98d37a29121d39f23663af9f5a5e64810219abd4f7d168004cc504dd3c"
+      url "https://github.com/lukeshay/envfuse/releases/download/v0.3.0/envfuse-linux-x64.tar.gz"
+      sha256 "2e995e7b37391abfc98f2084edf323127c32d11e8939eeb4ae26a437c7054b07"
     end
   end
 
