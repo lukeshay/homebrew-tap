@@ -2,23 +2,23 @@
 class Docfuse < Formula
   desc "Simple Markdown documentation generator"
   homepage "https://github.com/lukeshay/docfuse"
-  version "0.1.0"
+  version "0.2.0"
   license "Apache-2.0"
 
   on_macos do
     depends_on arch: :arm64
-    url "https://github.com/lukeshay/docfuse/releases/download/v0.1.0/docfuse-macos-arm64.tar.gz"
-    sha256 "57b3e6678352793c6ff734b0dce6d641f2dded4b4f7356d3c5b2c46d3f501ead"
+    url "https://github.com/lukeshay/docfuse/releases/download/v0.2.0/docfuse-macos-arm64.tar.gz"
+    sha256 "11f741d37da053b0ef55f9c48037abfb26443bdd34aae00fdc19962021f188e7"
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/lukeshay/docfuse/releases/download/v0.1.0/docfuse-linux-arm64.tar.gz"
-      sha256 "a8825e0e7ad570f14e9c37768982643413cbd4102f277428ef8bcc52af76a947"
+      url "https://github.com/lukeshay/docfuse/releases/download/v0.2.0/docfuse-linux-arm64.tar.gz"
+      sha256 "d07485011ee70da03d462d915c96da122b2ac1eb8d458db7a485e59f2ed68b08"
     end
     on_intel do
-      url "https://github.com/lukeshay/docfuse/releases/download/v0.1.0/docfuse-linux-x64.tar.gz"
-      sha256 "7b8bf77a32ee3967404bd6863b4fd663a24b0a614eb6387628508cdea7a9cce5"
+      url "https://github.com/lukeshay/docfuse/releases/download/v0.2.0/docfuse-linux-x64.tar.gz"
+      sha256 "07c9390141740bb1e79b64788e217b2822724c03d0b63536f86c2c07a7a08446"
     end
   end
 
